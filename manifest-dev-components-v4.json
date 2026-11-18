@@ -1,0 +1,92 @@
+{
+  "schema_version": 3,
+  "last_updated": "2026-11-12T12:36:55Z",
+  "components": {
+    "launcher": {
+      "version": "0.5.4-dev.7",
+      "required": true,
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.4-dev.7/RacerCore_develop_launcher_0.5.4-dev.7.zip",
+      "sha256": "7FF1AABDEEA7BF988C300BBACAA0A261CF81934ECA6BA434AD75245146E6C4B7",
+      "changelog": "",
+      "optimized": {
+        "format": "compact-v1",
+        "base_version": "0.5.4-dev.6",
+        "file": "RacerCore_develop_launcher_0.5.4-dev.7-compact.zip",
+        "sha256": "03caebcaf3885bde154152242ab847f2243aa1c340fff6063dea97cb610172af",
+        "version": "0.5.4-dev.7",
+        "origin": "new",
+        "tag": "v0.5.4-dev.7",
+        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.4-dev.7/RacerCore_develop_launcher_0.5.4-dev.7-compact.zip"
+      }
+    },
+    "logger": {
+      "version": "0.5.4-dev.7",
+      "required": true,
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.4-dev.7/RacerCore_develop_logger_0.5.4-dev.7.zip",
+      "sha256": "A398D07078377D6FF90C471A97AEAD1F0EE3E71FA274EF149F62137A0414AD0E",
+      "changelog": ""
+    },
+    "webapp": {
+      "version": "0.5.4-dev.7",
+      "required": false,
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.4-dev.7/RacerCore_develop_webapp_0.5.4-dev.7.zip",
+      "sha256": "02AB9FF462B0295DFB10BA123A55BF9B45E1BEDCD29897F41E733782DE91D206",
+      "changelog": "",
+      "optimized": {
+        "format": "compact-v1",
+        "base_version": "0.5.4-dev.6",
+        "file": "RacerCore_develop_webapp_0.5.4-dev.7-compact.zip",
+        "sha256": "30f60f3765a5823bd773fe482f61b95acc76d51d3ba8a4210a67a3338e243653",
+        "version": "0.5.4-dev.7",
+        "origin": "new",
+        "tag": "v0.5.4-dev.7",
+        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.4-dev.7/RacerCore_develop_webapp_0.5.4-dev.7-compact.zip"
+      }
+    },
+    "kokoro_runtime": {
+      "version": "1.0.1",
+      "required": false,
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.4.9-dev.1/RacerCore_develop_kokoro_runtime_1.0.1.zip",
+      "sha256": "F29279CD88181DDDDB6060FD03BB9E7F8C24966CC8CF2AC60D6E65309F115710",
+      "changelog": ""
+    },
+    "frontend": {
+      "version": "0.5.4-dev.7",
+      "required": true,
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.4-dev.7/RacerCore_develop_frontend_0.5.4-dev.7.zip",
+      "sha256": "2160A57919258A70D7C4BAD23A8187BE560524D03A2EC03EDF1A9760D8867473",
+      "changelog": "",
+      "optimized": {
+        "format": "compact-v1",
+        "base_version": "0.5.4-dev.6",
+        "file": "RacerCore_develop_frontend_0.5.4-dev.7-compact.zip",
+        "sha256": "bfba6a703e33558324147f96674487fcfde3af044966baf7bda4dbda45d4a982",
+        "version": "0.5.4-dev.7",
+        "origin": "new",
+        "tag": "v0.5.4-dev.7",
+        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.4-dev.7/RacerCore_develop_frontend_0.5.4-dev.7-compact.zip"
+      }
+    }
+  },
+  "announcements": [],
+  "manual_artifacts": {
+    "launcher_repair": {
+      "version": "0.5.4-dev.7",
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.4-dev.7/RacerCore_develop_launcher_0.5.4-dev.7.zip",
+      "sha256": "7FF1AABDEEA7BF988C300BBACAA0A261CF81934ECA6BA434AD75245146E6C4B7",
+      "description": ""
+    }
+  },
+  "suite": {
+    "version": "0.5.4-dev.7",
+    "base_version": "0.5.4",
+    "channel": "develop",
+    "candidate_revision": 7,
+    "source_commit": "a30088cec75e22085386aad3b27d5adb5edcee02"
+  },
+  "signature": {
+    "alg": "ed25519",
+    "key": "racer-2026-10",
+    "sig": "QMGTO/bQY0I80/cGRbCIktxGlvE9TtdCtXtbFzvWRYUYWKrGX+q8PIr+N0dIaFUcP3xWDHZcrbJdg8e38TuJCg=="
+  }
+}
