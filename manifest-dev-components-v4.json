@@ -1,46 +1,46 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-08T07:15:02Z",
+  "last_updated": "2026-12-08T17:16:06Z",
   "components": {
     "launcher": {
-      "version": "0.5.5-dev.1",
+      "version": "0.5.5-dev.2",
       "required": true,
-      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.1/RacerCore_develop_launcher_0.5.5-dev.1.zip",
-      "sha256": "104B5EDFAF3B0EEF558AD951EBA6FD50CB67630D13451753FF7E10818A6B8910",
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_launcher_0.5.5-dev.2.zip",
+      "sha256": "E944A0D50F6AF6EC7E2A8DF8987044E3E3FE4CDAE1EAEFB71C53FCDA0CF7E8E6",
       "changelog": "",
       "optimized": {
         "format": "compact-v1",
-        "base_version": "0.5.4-dev.7",
-        "file": "RacerCore_develop_launcher_0.5.5-dev.1-compact.zip",
-        "sha256": "278eea8d8f746969c456fe930f7cf8264687eccd7a65815b3e9eb68c3aa498e9",
-        "version": "0.5.5-dev.1",
+        "base_version": "0.5.5-dev.1",
+        "file": "RacerCore_develop_launcher_0.5.5-dev.2-compact.zip",
+        "sha256": "ea15f7d52a77bd7dbaadf6fd7ee5a724092e1de23f0e67bd869276958bcea925",
+        "version": "0.5.5-dev.2",
         "origin": "new",
-        "tag": "v0.5.5-dev.1",
-        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.1/RacerCore_develop_launcher_0.5.5-dev.1-compact.zip"
+        "tag": "v0.5.5-dev.2",
+        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_launcher_0.5.5-dev.2-compact.zip"
       }
     },
     "logger": {
-      "version": "0.5.5-dev.1",
+      "version": "0.5.5-dev.2",
       "required": true,
-      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.1/RacerCore_develop_logger_0.5.5-dev.1.zip",
-      "sha256": "E417209FF06125FC0E2092D6B44E001D025446C06AC6C810C7DB21A3A0AC5203",
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_logger_0.5.5-dev.2.zip",
+      "sha256": "9B35CB26BBCC78F25820BAF0E8B07F1CCBE638B2E52A07A133213449D7F6014E",
       "changelog": ""
     },
     "webapp": {
-      "version": "0.5.5-dev.1",
+      "version": "0.5.5-dev.2",
       "required": false,
-      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.1/RacerCore_develop_webapp_0.5.5-dev.1.zip",
-      "sha256": "4F52DB346A4C114A81BCDCD47631C3C2F73F66113371EA92174E8BE42264957A",
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_webapp_0.5.5-dev.2.zip",
+      "sha256": "D9C6F0B73426CDBBB36608AAAF9E28ADEEB72681A79A06E88B23229377D5716D",
       "changelog": "",
       "optimized": {
         "format": "compact-v1",
-        "base_version": "0.5.4-dev.7",
-        "file": "RacerCore_develop_webapp_0.5.5-dev.1-compact.zip",
-        "sha256": "9078104e45dc70c520f09db789682b198557567753473cc3aa744c8c58d81f03",
-        "version": "0.5.5-dev.1",
+        "base_version": "0.5.5-dev.1",
+        "file": "RacerCore_develop_webapp_0.5.5-dev.2-compact.zip",
+        "sha256": "df9acb57eaf4a118958d156956d97163c186dca945f24b5ac1e6eee5a75c4a3c",
+        "version": "0.5.5-dev.2",
         "origin": "new",
-        "tag": "v0.5.5-dev.1",
-        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.1/RacerCore_develop_webapp_0.5.5-dev.1-compact.zip"
+        "tag": "v0.5.5-dev.2",
+        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_webapp_0.5.5-dev.2-compact.zip"
       }
     },
     "kokoro_runtime": {
@@ -51,42 +51,42 @@
       "changelog": ""
     },
     "frontend": {
-      "version": "0.5.5-dev.1",
+      "version": "0.5.5-dev.2",
       "required": true,
-      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.1/RacerCore_develop_frontend_0.5.5-dev.1.zip",
-      "sha256": "E3E2F2EBB8AA915B005C0B19DEB14C1D939DCD38CEB62F4BD8D0BECCCE458F29",
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_frontend_0.5.5-dev.2.zip",
+      "sha256": "591ED468EB17FD2C5C4D7DB2FE9F7C4F00C37FBA823213DEA7FB939609962B5B",
       "changelog": "",
       "optimized": {
         "format": "compact-v1",
-        "base_version": "0.5.4-dev.7",
-        "file": "RacerCore_develop_frontend_0.5.5-dev.1-compact.zip",
-        "sha256": "275010a4332d410aba34db31811c594ab48bd65867ec17ee92efe35562d06982",
-        "version": "0.5.5-dev.1",
+        "base_version": "0.5.5-dev.1",
+        "file": "RacerCore_develop_frontend_0.5.5-dev.2-compact.zip",
+        "sha256": "01b371746f6cf52b2747645feded0a3d170531416bbb8d2af5eb30fc28e536af",
+        "version": "0.5.5-dev.2",
         "origin": "new",
-        "tag": "v0.5.5-dev.1",
-        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.1/RacerCore_develop_frontend_0.5.5-dev.1-compact.zip"
+        "tag": "v0.5.5-dev.2",
+        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_frontend_0.5.5-dev.2-compact.zip"
       }
     }
   },
   "announcements": [],
   "manual_artifacts": {
     "launcher_repair": {
-      "version": "0.5.5-dev.1",
-      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.1/RacerCore_develop_launcher_0.5.5-dev.1.zip",
-      "sha256": "104B5EDFAF3B0EEF558AD951EBA6FD50CB67630D13451753FF7E10818A6B8910",
+      "version": "0.5.5-dev.2",
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_launcher_0.5.5-dev.2.zip",
+      "sha256": "E944A0D50F6AF6EC7E2A8DF8987044E3E3FE4CDAE1EAEFB71C53FCDA0CF7E8E6",
       "description": ""
     }
   },
   "suite": {
-    "version": "0.5.5-dev.1",
+    "version": "0.5.5-dev.2",
     "base_version": "0.5.5",
     "channel": "develop",
-    "candidate_revision": 1,
-    "source_commit": "1858551ff380fc5b7a74cd2df96ae05c6df02c74"
+    "candidate_revision": 2,
+    "source_commit": "e57ac258d9bd119d8789594219163181b0dbd212"
   },
   "signature": {
     "alg": "ed25519",
     "key": "racer-2026-10",
-    "sig": "EZ6Xz/R6XBqnLSilvE4stMYhlN13sETXlxVFK6CT3VpsTXSte0ZUm4gOIGM5P7t9PVqIhhDU7OqtyKf7W2FWCQ=="
+    "sig": "orr/rSHe5eOiicN99mbe5jIqBVafv52rHhaFCaZZ28a9RtDtDG2HTYYi8l1cgszDGuGtY4+Ra6nlUT+vOplMCA=="
   }
 }
