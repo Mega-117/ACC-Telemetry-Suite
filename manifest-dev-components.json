@@ -1,22 +1,22 @@
 {
   "schema_version": 3,
-  "last_updated": "2026-12-08T17:16:06Z",
+  "last_updated": "2026-12-09T13:17:45Z",
   "components": {
     "launcher": {
-      "version": "0.5.5-dev.2",
+      "version": "0.5.5-dev.3",
       "required": true,
-      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_launcher_0.5.5-dev.2.zip",
-      "sha256": "E944A0D50F6AF6EC7E2A8DF8987044E3E3FE4CDAE1EAEFB71C53FCDA0CF7E8E6",
+      "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.3/RacerCore_develop_launcher_0.5.5-dev.3.zip",
+      "sha256": "6F97AC032478BE99BB92B7F4BDF2878BD70DB84512294A022C14526AC7240A93",
       "changelog": "",
       "optimized": {
         "format": "compact-v1",
-        "base_version": "0.5.5-dev.1",
-        "file": "RacerCore_develop_launcher_0.5.5-dev.2-compact.zip",
-        "sha256": "ea15f7d52a77bd7dbaadf6fd7ee5a724092e1de23f0e67bd869276958bcea925",
-        "version": "0.5.5-dev.2",
+        "base_version": "0.5.5-dev.2",
+        "file": "RacerCore_develop_launcher_0.5.5-dev.3-compact.zip",
+        "sha256": "0185a166db32b1202f04d5aa6aef9ec649750635e8f020ec61fcbcc89d1f58c8",
+        "version": "0.5.5-dev.3",
         "origin": "new",
-        "tag": "v0.5.5-dev.2",
-        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.2/RacerCore_develop_launcher_0.5.5-dev.2-compact.zip"
+        "tag": "v0.5.5-dev.3",
+        "download_url": "https://github.com/Mega-117/ACC-Telemetry-Suite/releases/download/v0.5.5-dev.3/RacerCore_develop_launcher_0.5.5-dev.3-compact.zip"
       }
     }
   },
@@ -26,15 +26,15 @@
   },
   "announcements": [],
   "suite": {
-    "version": "0.5.5-dev.2",
+    "version": "0.5.5-dev.3",
     "base_version": "0.5.5",
     "channel": "develop",
-    "candidate_revision": 2,
-    "source_commit": "e57ac258d9bd119d8789594219163181b0dbd212"
+    "candidate_revision": 3,
+    "source_commit": "56f926b95a1f4d57ea83405208088f1ed35c58f8"
   },
   "signature": {
     "alg": "ed25519",
     "key": "racer-2026-10",
-    "sig": "9UJYhDEkPf8jjUFOy+bLmWBd3LAH0nlCVGYa1a5qcERPkZJ2LKBDj99hBQrjzmK39YWwKlYWwLi5Gh3gsf5mCQ=="
+    "sig": "tvLtdQWawgehtUbK/nQBEe9zcIzY3eitRGRkHcJMKUFaYJyxc7Yr1BPf7wSa9FXkW9A2pFnGnnR2jROJXRWsDw=="
   }
 }
